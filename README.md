@@ -2,7 +2,7 @@
 
 Senior Backend Engineer · Distributed Systems · Event-Driven Architecture
 
-17+ years building backend software, from Oracle and PL/SQL enterprise systems to event-driven Python microservices. Most of my work is about what happens when things fail: retries, recovery, and keeping data consistent across services.
+18+ years building backend software, from Oracle and PL/SQL enterprise systems to event-driven Python microservices. Most of my work is about what happens when things fail: retries, recovery, and keeping data consistent across services.
 
 ### What I work on
 - Event-driven architectures and microservices
